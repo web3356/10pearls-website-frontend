@@ -1,0 +1,35 @@
+.nav-link-hover {
+  position: relative;
+  color: white; /* default color */
+  transition: color 0.3s;
+}
+
+.nav-link-hover::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px; /* underline thickness */
+  left: 0;
+  bottom: -5px; /* distance from text */
+  background-color: yellow; /* line color */
+  transition: width 0.2s;
+}
+
+.nav-link-hover:hover::after {
+  width: 100%; /* full underline on hover */
+}
+
+
+.custom-btn {
+  height: 3rem;
+  width: 9rem;
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+  transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: black;
+  color: white;
+}
